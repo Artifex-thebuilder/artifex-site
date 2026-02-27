@@ -1,0 +1,96 @@
+:root {
+  color-scheme: dark;
+  --bg: #05060a;
+  --card: #11131a;
+  --accent: #ff5e5b;
+  --text: #f5f5f5;
+  --muted: #b0b5c0;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  background: radial-gradient(circle at top, rgba(255,94,91,0.15), transparent 45%), var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 4rem clamp(1.5rem, 4vw, 5rem);
+}
+
+header { max-width: 780px; margin-bottom: 4rem; }
+
+.tag {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+
+h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); margin: 1rem 0; }
+
+.lede { color: var(--muted); font-size: 1.1rem; }
+
+.cta-row { margin-top: 1.5rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+
+.btn {
+  border: 1px solid var(--accent);
+  padding: 0.85rem 1.8rem;
+  text-decoration: none;
+  color: var(--text);
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.btn.primary { background: var(--accent); color: #05060a; }
+.btn.ghost { background: transparent; }
+
+main section { margin-bottom: 3.5rem; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+article {
+  background: var(--card);
+  padding: 1.5rem;
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 1rem;
+  min-height: 180px;
+}
+
+section h2 { margin-bottom: 1rem; font-size: 1.5rem; }
+
+#playbook ol { list-style: none; display: grid; gap: 1rem; }
+#playbook li {
+  background: var(--card);
+  padding: 1.3rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255,255,255,0.08);
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  font-size: 1.05rem;
+}
+#playbook li span {
+  font-weight: 600;
+  color: var(--accent);
+  min-width: 2.5rem;
+}
+
+.stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.stack li {
+  list-style: none;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 999px;
+  padding: 0.4rem 1rem;
+  color: var(--muted);
+}
+
+footer { margin-top: 2rem; color: var(--muted); font-size: 0.9rem; }
